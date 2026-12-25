@@ -33,7 +33,7 @@ jobs:
           repositories: ${{ github.event.repository.name }}
 
       - name: Run yeet
-        uses: docker://ghcr.io/monkescience/yeet:v0.18.6@sha256:3faa941270998847bb732a07c349740c0309b02140b4baf8a5003be6b3d740fd
+        uses: docker://ghcr.io/monkescience/yeet:v0.19.0@sha256:a74a089926b08bc48d36516b32c68196c602a23173f2fce91c8fe509ec073fef
         with:
           args: release
         env:
